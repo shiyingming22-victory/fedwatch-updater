@@ -1,12 +1,12 @@
 {
   "meeting": "2026-12-09",
   "effr": 3.89,
-  "trade_date": "2026-12-02",
+  "trade_date": "2026-12-03",
   "probabilities": {
     "3.75-4.00": 1.6,
     "4.00-4.25": 98.4
   },
   "consensus_high": true,
-  "updated": "2026-12-03T21:38:49Z",
+  "updated": "2026-12-04T11:07:54Z",
   "source": "cme_settlements+fred"
 }
